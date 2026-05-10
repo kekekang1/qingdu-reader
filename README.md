@@ -82,6 +82,14 @@ dist\清读 Reader\
 - winotify
 - PyInstaller
 
+## 贡献者
+
+- kekekang1
+
+## 发行版
+
+GitHub Release 将提供 Windows 便携版下载包。
+
 ## 说明
 
 MOBI / AZW / AZW3 可以导入入库，但首版不直接解析阅读内容。若要阅读，请先转换为 EPUB、PDF 或 TXT。
